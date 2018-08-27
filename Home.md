@@ -4,3 +4,5 @@ Elements of this method have been updated since the publication of the original 
 Overview of analysis method
 
 The following main processing steps are applied to each image recorded by the silhouette system: 1) Each image is corrected by a clean background to reduce noise; 2) The corrected image is segmented (binarized) to produce a logical image (zeros and ones) of the particles detected; 3) Particles in the binary image are then counted and particle properties (geometry and particle type) are calculated for each particle; 4) The particle size distribution is calculated by counting Equivalent Circular Diameters (ECD) into their appropriate volume size class (log-spaced size bins as per the LISST-100 and LISST-HOLO, but extending up to a maximum diameter of several cm).
+
+The background image used for correction of each raw is calculated from an average of images recorded immediately prior to the raw image being processed. This allows for real-time moving average background correction. The correction of images reduces noise and gradients in background illumination and small fouling artifacts that may appear of the optics.
