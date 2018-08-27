@@ -1,0 +1,6 @@
+The original method for basic analysis of size distributions is described here: Davies, E. J., P. J. Brandvik, F. Leirvik, and R. Nepstad. 2016. The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater. Mar. Pollut. Bull. doi:10.1016/j.marpolbul.2016.11.063
+
+Elements of this method have been updated since the publication of the original paper. The main methodological difference is that TensorFlow is now used to classify particles.
+Overview of analysis method
+
+The following main processing steps are applied to each image recorded by the silhouette system: 1) Each image is corrected by a clean background to reduce noise; 2) The corrected image is segmented (binarized) to produce a logical image (zeros and ones) of the particles detected; 3) Particles in the binary image are then counted and particle properties (geometry and particle type) are calculated for each particle; 4) The particle size distribution is calculated by counting Equivalent Circular Diameters (ECD) into their appropriate volume size class (log-spaced size bins as per the LISST-100 and LISST-HOLO, but extending up to a maximum diameter of several cm).
