@@ -50,3 +50,6 @@ The following main processing steps are applied to each image recorded by the si
 4. The particle size distribution is calculated by counting Equivalent Circular Diameters (ECD) into their appropriate volume size class (this is done in a similar way to the log-spaced size bins used by Sequoia Scientific's LISST and LISST-HOLO ([http://holoproc.marinephysics.org](http://holoproc.marinephysics.org)) instruments, but extending up to a maximum diameter of several cm).
 
 The background image used for correction of each raw is calculated from an average of images recorded immediately prior to the raw image being processed. This allows for real-time moving average background correction. The correction of images reduces noise and gradients in background illumination and small fouling artifacts that may appear of the optics.
+
+An example summary of particle images and statistics that are obtained from PySilCam:
+![](images/ExampleAutoSummaryReport.png)
