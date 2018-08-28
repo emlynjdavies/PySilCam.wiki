@@ -7,6 +7,8 @@ Conventional lens-based imaging of suspended particles often suffers from limita
 
 SINTEF's SilCam has been developed in-house within the department of Environmental Technology, initially to measure large particulate pollutants in seawater. The system has been used both in large-scale experimental subsea releases of oil and gas, and in the field to quantify the distribution of suspended material such as zooplankton, large phytoplankton, mineral grains and marine snow. Images are analysed to provide size distribution and concentrations spanning from ~50𝜇𝑚 to several cm in length, and an approach utilising Deep Convolutional Neural Networks ([Tensorflow](https://www.tensorflow.org)) is used to identify the type of particle, be it a copepod, diatom chain, marine snow etc. True, in-focus particle images are recorded in colour directly, so minimal processing is needed. These images look very much like microscope images (albeit in a lower magnification). A typical image (of 15MB) is processed in about 0.7 seconds to retrieve a particle size distribution, concentration and classified particle types within the image.
 
+![](images/image002.png)
+
 
 ## Past, present and future activity
 The SilCam is under continuing development to address the ever-evolving research questions within marine environmental research.
