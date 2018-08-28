@@ -1,3 +1,5 @@
+# Introduction
+
 We are often challenged by research questions about small particles in the ocean: How big are they, what are they, and how do they move. These are challenging questions to answer because accurate measurement small particles suspended in the water is technically demanding due to their complicated, delicate structures which cover a wide range of sizes, concentrations, and movement characteristics.
 
 In the past few years we have developed some new in-situ particle imaging techniques to help answer questions surrounding the nature of suspended particles in the marine environment.
@@ -30,6 +32,8 @@ The SilCam is under continuing development to address the ever-evolving research
 * Microplastic detection and monitoring.
 * Behaviour of meso-zooplankton within thin layers.
 * In-situ identification of sub-lethal toxic effects on meso-zooplankton.
+
+# The Method
 
 The original method for basic analysis of size distributions is described here: Davies, E. J., P. J. Brandvik, F. Leirvik, and R. Nepstad. 2016. The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater. Mar. Pollut. Bull. [doi:10.1016/j.marpolbul.2016.11.063](doi:10.1016/j.marpolbul.2016.11.063)
 
