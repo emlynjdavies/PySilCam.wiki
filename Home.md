@@ -31,7 +31,7 @@ The SilCam is under continuing development to address the ever-evolving research
 * Behaviour of meso-zooplankton within thin layers.
 * In-situ identification of sub-lethal toxic effects on meso-zooplankton.
 
-The original method for basic analysis of size distributions is described here: Davies, E. J., P. J. Brandvik, F. Leirvik, and R. Nepstad. 2016. The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater. Mar. Pollut. Bull. doi:10.1016/j.marpolbul.2016.11.063
+The original method for basic analysis of size distributions is described here: Davies, E. J., P. J. Brandvik, F. Leirvik, and R. Nepstad. 2016. The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater. Mar. Pollut. Bull. [doi:10.1016/j.marpolbul.2016.11.063](doi:10.1016/j.marpolbul.2016.11.063)
 
 Elements of this method have been updated since the publication of the original paper. The main methodological difference is that TensorFlow is now used to classify particles.
 
