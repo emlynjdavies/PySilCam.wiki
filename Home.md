@@ -5,14 +5,17 @@ Conventional lens-based imaging of suspended particles often suffers from limita
 
 SINTEF's SilCam has been developed in-house within the department of Environmental Technology, initially to measure large particulate pollutants in seawater. The system has been used both in large-scale experimental subsea releases of oil and gas, and in the field to quantify the distribution of suspended material such as zooplankton, large phytoplankton, mineral grains and marine snow. Images are analysed to provide size distribution and concentrations spanning from ~50𝜇𝑚 to several cm in length, and an approach utilising Deep Convolutional Neural Networks is used to identify the type of particle, be it a copepod, diatom chain, marine snow etc. True, in-focus particle images are recorded in colour directly, so minimal processing is needed. These images look very much like microscope images (albeit in a lower magnification). A typical image (of 15MB) is processed in about 0.7 seconds to retrieve a particle size distribution, concentration and classified particle types within the image.
 
+
 ## Past, present and future activity
 The SilCam is under continuing development to address the ever-evolving research questions within marine environmental research.
+
 **Past developments have enabled (and continue to support) research on the following topics:**
 * Quantifying the effect of subsea dispersant injection on oil droplet and gas bubble size distributions.
 * Quantifying the effect of high pressure on the efficiency of subsea dispersant injection applied to mixed oil and gas releases.
 * Mapping characteristics of particles surrounding a submarine mine tailings discharge.
 * Measurements of gas bubble size distributions from subsea gas releases.
 * Automatic identification of salmon lice.
+
 **Ongoing activity relating directly to development of the SilCam include the following applications:**
 * Autonomous measurements of meso-zooplankton onboard AUVs.
 * Enhancing capabilities for subsea blowout monitoring.
@@ -20,6 +23,7 @@ The SilCam is under continuing development to address the ever-evolving research
 * New technology for real-time monitoring and modelling of drilling discharges.
 * Automated subsea dispersant injection.
 * Improving understanding of the nature and movement of marine oil snow.
+
 **Future challenges we seek to address, include:**
 * Autonomous resource mapping of fish eggs, larvae, and copepods via combined imaging and acoustic monitoring.
 * In-situ salmon lice monitoring and warning systems.
