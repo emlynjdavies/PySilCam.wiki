@@ -111,7 +111,7 @@ delete all .silc files
 
 `git branch editing_branch_name`
 * Make some edits to the repo
-* Commit your changes:
+* Add and Commit your changes:
 
 `git commit -am "description of change"`
 * Push your changes:
