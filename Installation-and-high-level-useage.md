@@ -104,6 +104,9 @@ delete all .silc files
 * Clone from github at: emlynjdavies/pysilcam:
 
 `git clone https://github.com/emlynjdavies/PySilCam`
+* Move to the repo:
+
+`cd PySilCam`
 * Make a new branch for working on changes to the code:
 
 `git branch editing_branch_name`
