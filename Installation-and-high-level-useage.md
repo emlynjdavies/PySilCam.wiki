@@ -114,9 +114,12 @@ delete all .silc files
 
 `git checkout editing_branch_name`
 * Make some edits to the repo
-* Add and Commit your changes:
+* Add the files to commit:
 
-`git commit -am "description of change"`
+`git add changed_file`
+Commit your changes:
+
+`git commit -m "description of change"`
 * Push your changes:
 
 `git push --set-upstream origin editing_branch_name`
