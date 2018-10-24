@@ -100,9 +100,10 @@ delete all .silc files
 # Making changes
 
 * use your github user account or create one
-* clone from github at: emlynjdavies/pysilcam https://github.com/emlynjdavies/PySilCam
+* clone from github at: emlynjdavies/pysilcam
+`git clone https://github.com/emlynjdavies/PySilCam`
 * git branch editing_branch_name
-* <make some edits to the repo>
+* make some edits to the repo
 * git commit
 * git push --set-upstream origin editing_branch_name
 * git push
