@@ -106,7 +106,9 @@ delete all .silc files
 * Make some edits to the repo
 * Commit your changes `git commit -am "description of change"`
 * Push your changes:
+
 `git push --set-upstream origin editing_branch_name`
+
 `git push`
 * Create pull request on github
   * Review required
