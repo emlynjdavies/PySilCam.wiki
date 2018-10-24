@@ -53,9 +53,9 @@ Unix: `source activate sctest`  (Windows: `activate sctest`)
 
 Use a location with some available disc (maybe 10GB) space on computer
 
-`git clone ssh://git@git.code.sintef.no/cam/pysilcam.git (may need access permission)`
+`git clone git@github.com:emlynjdavies/PySilCam.git
 
-`cd pysilcam`
+`cd PySilCam`
 
 ## setup pysilcam
 
