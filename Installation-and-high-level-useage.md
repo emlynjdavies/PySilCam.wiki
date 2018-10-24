@@ -35,7 +35,7 @@ Options:
 
 # Setup and testing
 
-## install and setup python
+## Install and setup python
 
 install conda →  https://www.anaconda.com/download/ Python 3.6 version
 
@@ -49,7 +49,7 @@ Unix: `source activate sctest`  (Windows: `activate sctest`)
 
 `yes | pip install tensorflow==1.1.0 tflearn h5py cmocean psutil openpyxl Sphinx sphinxcontrib-napoleon`
 
-## install and setup PySilCam
+## Install and setup PySilCam
 
 Use a location with some available disc (maybe 10GB) space on computer
 
@@ -57,7 +57,7 @@ Use a location with some available disc (maybe 10GB) space on computer
 
 `cd PySilCam`
 
-## setup pysilcam
+## Setup pysilcam
 
 Unzip the trained tensorflow model from [here](https://github.com/emlynjdavies/PySilCam/wiki/tflmodel/tflmodel.zip)
 
@@ -96,3 +96,15 @@ you need to do the following:
 check 'images' are acquiring and ctrl-c to stop. Do not leave this running for long because your disc will fill up!
 
 delete all .silc files
+
+# Making changes
+
+* use your github user account or create one
+* clone from github at: emlynjdavies/pysilcam https://github.com/emlynjdavies/PySilCam
+* git branch editing_branch_name
+* <make some edits to the repo>
+* git commit
+* git push --set-upstream origin editing_branch_name
+* git push
+* create pull request
+* * Review required
