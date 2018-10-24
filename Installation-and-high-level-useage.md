@@ -107,4 +107,4 @@ delete all .silc files
 * git push --set-upstream origin editing_branch_name
 * git push
 * create pull request
-** Review required
+  * Review required
