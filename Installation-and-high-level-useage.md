@@ -110,6 +110,9 @@ delete all .silc files
 * Make a new branch for working on changes to the code:
 
 `git branch editing_branch_name`
+* Checkout the new branch:
+
+`git checkout editing_branch_name`
 * Make some edits to the repo
 * Add and Commit your changes:
 
