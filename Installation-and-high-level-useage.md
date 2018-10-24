@@ -99,13 +99,15 @@ delete all .silc files
 
 # Making changes
 
-* use your github user account or create one
+* Use your github user account or create one
 * Follow instructions here for generating ssh key and adding it to github: [https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
-* clone from github at: emlynjdavies/pysilcam  `git clone https://github.com/emlynjdavies/PySilCam`
-* git branch editing_branch_name
-* make some edits to the repo
-* git commit
-* git push --set-upstream origin editing_branch_name
-* git push
-* create pull request
+* Clone from github at: emlynjdavies/pysilcam  `git clone https://github.com/emlynjdavies/PySilCam`
+* Make a new branch for working on changes to the code `git branch editing_branch_name`
+* Make some edits to the repo
+* Commit your changes `git commit -am "description of change"`
+* Push your changes:
+`git push --set-upstream origin editing_branch_name`
+`git push`
+* Create pull request on github
   * Review required
+  * Conflics will be resolved and changes merged into the master branch, called 'public'
