@@ -4,22 +4,14 @@
 
 - `pip install sphinxcontrib-napoleon`
 
-- Create a docs folder in the pysilcam repository, at the same level as setup.py. It should look like:
-<br/>pysilcam
-<br/><br/>__main_py
-acquisition.py
-process.py
-...
-docs
-setup.py
-
+- Create a docs folder in the pysilcam repository, at the same level as setup.py.
   If a docs folder already exists, make sure it is empty.
 
 - In the docs folder, run : sphinx-quickstart
   Use the default configuration except for the following : 
-  \> Separate source and build directories (y/n) [n]: y
-  \> autodoc: automatically insert docstrings from modules (y/n) [n]: y
-  \> Create Windows command file? (y/n) [y]: n
+  > Separate source and build directories (y/n) [n]: y
+  > autodoc: automatically insert docstrings from modules (y/n) [n]: y
+  > Create Windows command file? (y/n) [y]: n
 
 - In the file docs/source/conf.py, uncomment the following lines and adapt the path :
 `  import os`
