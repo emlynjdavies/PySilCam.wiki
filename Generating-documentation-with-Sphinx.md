@@ -14,11 +14,11 @@
   <br/>Create Windows command file? (y/n) [y]: n
 
 - In the file docs/source/conf.py, uncomment the following lines and adapt the path :
-`  import os`
-  `import sys`
-  `sys.path.insert(0, os.path.abspath('../pysilcam'))`
-  and add the napoleon extension:
-  `extensions = ['sphinx.ext.autodoc', 'sphinxcontrib.napoleon']`
+  <br/>`import os`
+  <br/>`import sys`
+  <br/>`sys.path.insert(0, os.path.abspath('../pysilcam'))`
+  <br/>and add the napoleon extension:
+  <br/>`extensions = ['sphinx.ext.autodoc', 'sphinxcontrib.napoleon']`
 
 - from the docs folder, run :
   `sphinx-apidoc -f -o source/ ../pysilcam/`     (autogenerate documentation from python files)
