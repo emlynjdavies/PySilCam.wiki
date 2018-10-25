@@ -29,13 +29,11 @@
 
 - .rst files can be added to the documentation. For example, if we add README.rst in the docs/source/ folder, it needs to be added in index.rst :
 
-  â€‹
+  <br/>.. toctree::
+  <br/>   :maxdepth: 2
+  <br/>   :caption: Contents:
 
-  .. toctree::
-     :maxdepth: 2
-     :caption: Contents:
-
-     README
+  <br/>   README
 
   When running make html, the text contained in the README file is included in the documentation.
 ***
