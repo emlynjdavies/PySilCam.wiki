@@ -6,7 +6,7 @@
 
 - Create a docs folder in the pysilcam repository, at the same level as setup.py. It should look like:
 <br/>pysilcam
-__main_py
+<br/><br/>__main_py
 acquisition.py
 process.py
 ...
