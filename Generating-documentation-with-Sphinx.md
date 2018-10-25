@@ -21,8 +21,8 @@
   <br/>`extensions = ['sphinx.ext.autodoc', 'sphinxcontrib.napoleon']`
 
 - from the docs folder, run :
-  `sphinx-apidoc -f -o source/ ../pysilcam/`     (autogenerate documentation from python files)
-  `make html`  (make sure make is installed on your computer)
+  <br/>`sphinx-apidoc -f -o source/ ../pysilcam/`     (autogenerate documentation from python files)
+  <br/>`make html`  (make sure make is installed on your computer)
 - In docs/build/html, open modules.html. All the modules/classes/functions should be listed.
 
 - The auto generation of the documentation does not include the \_\_main\__.py file. It has to be manually added in the pysilcam.rst that has been generated.
