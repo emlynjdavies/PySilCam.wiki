@@ -5,13 +5,13 @@
 - `pip install sphinxcontrib-napoleon`
 
 - Create a docs folder in the pysilcam repository, at the same level as setup.py. It should look like:
-&nbsp pysilcam
-&nbsp&nbsp __main_py
-&nbsp&nbsp acquisition.py
-&nbsp&nbsp process.py
-&nbsp&nbsp ...
-&nbsp docs
-&nbsp setup.py
+<br/>pysilcam
+__main_py
+acquisition.py
+process.py
+...
+docs
+setup.py
 
   If a docs folder already exists, make sure it is empty.
 
