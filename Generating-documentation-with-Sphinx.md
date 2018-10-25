@@ -9,9 +9,9 @@
 
 - In the docs folder, run : sphinx-quickstart
   Use the default configuration except for the following : 
-  Separate source and build directories (y/n) [n]: y
-  autodoc: automatically insert docstrings from modules (y/n) [n]: y
-  Create Windows command file? (y/n) [y]: n
+  <br/>Separate source and build directories (y/n) [n]: y
+  <br/>autodoc: automatically insert docstrings from modules (y/n) [n]: y
+  <br/>Create Windows command file? (y/n) [y]: n
 
 - In the file docs/source/conf.py, uncomment the following lines and adapt the path :
 `  import os`
