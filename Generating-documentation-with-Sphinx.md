@@ -32,7 +32,6 @@
   <br/>.. toctree::
   <br/>   :maxdepth: 2
   <br/>   :caption: Contents:
-
   <br/>   README
 
   When running make html, the text contained in the README file is included in the documentation.
