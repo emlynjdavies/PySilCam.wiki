@@ -1,8 +1,8 @@
 # Here is a selection of some recent presentations and papers:
 
-"Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0)
-
 "Combining optics, imaging and artificial intelligence for in-situ characterisation of complex particle populations" [AGU Ocean Sciences, Feb 2018](https://www.dropbox.com/s/q1di4m3s2sa2qpg/Davies_et_al_AGU2018_selected_slides.pdf?dl=0)
+
+"Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0)
 
 **SilCam methods paper:** E.J. Davies, P.J. Brandvik, F. Leirvik, R. Nepstad, The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater, In Marine Pollution Bulletin, Volume 115, Issues 1–2, 2017, Pages 105-114, ISSN 0025-326X, doi:10.1016/j.marpolbul.2016.11.063
 
