@@ -51,5 +51,7 @@ The following main processing steps are applied to each image recorded by the si
 
 The background image used for correction of each raw is calculated from an average of images recorded immediately prior to the raw image being processed. This allows for real-time moving average background correction. The correction of images reduces noise and gradients in background illumination and small fouling artifacts that may appear of the optics.
 
+The background correction is performed such that transmittance retains sensible physical units, and thus pixel intensities within areas of a corrected image can be (approximately) related to attenuation. The shape of the approximated transmitted spectra (albeit limited to the RGB channels of the camera) can be used as a more quantifiable metric for certain types of material, which can be related to other measurable optical properties and remote sensing.
+
 An example summary of particle images and statistics that are obtained from PySilCam:
 ![](images/ExampleAutoSummaryReport.png)
