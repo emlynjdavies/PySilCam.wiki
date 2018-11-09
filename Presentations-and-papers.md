@@ -4,7 +4,7 @@
 
 "Combining optics, imaging and artificial intelligence for in-situ characterisation of complex particle populations" [AGU Ocean Sciences, Feb 2018](https://www.dropbox.com/s/q1di4m3s2sa2qpg/Davies_et_al_AGU2018_selected_slides.pdf?dl=0)
 
-**SilCam methods paper:** E.J. Davies, P.J. Brandvik, F. Leirvik, R. Nepstad, The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater, In Marine Pollution Bulletin, Volume 115, Issues 1–2, 2017, Pages 105-114, ISSN 0025-326X, [https://doi.org/10.1016/j.marpolbul.2016.11.063.](https://doi.org/10.1016/j.marpolbul.2016.11.063.)
+**SilCam methods paper:** E.J. Davies, P.J. Brandvik, F. Leirvik, R. Nepstad, The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater, In Marine Pollution Bulletin, Volume 115, Issues 1–2, 2017, Pages 105-114, ISSN 0025-326X, doi:10.1016/j.marpolbul.2016.11.063
 
 **Mine tailings measurements:** Emlyn J. Davies, Raymond Nepstad, In situ characterisation of complex suspended particulates surrounding an active submarine tailings placement site in a Norwegian fjord, In Regional Studies in Marine Science, Volume 16, 2017, Pages 198-207, ISSN 2352-4855, [https://doi.org/10.1016/j.rsma.2017.09.008.](https://doi.org/10.1016/j.rsma.2017.09.008.)
 
