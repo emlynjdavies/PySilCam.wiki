@@ -4,9 +4,27 @@
 
 "Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0)
 
+**Arden Ahnell, Emlyn J. Davies, Frode Leirvik, Per J. Brandvik, (2018) “Optical Monitoring of Subsea Blowout Droplets and Subsea Dispersant Efficacy”, AMOP Proceedings, Victoria, Canada, October 2018.
+
+**Odd G. Brakstad, Emlyn J. Davies, Deni Ribicic, Anika Winkler, Ute Brönner, Roman Netzer, (2018), “Biodegradation of dispersed oil in natural seawaters from Western Greenland and a Norwegian fjord”, Polar Biology, DOI:10.1007/s00300-018-2380-8
+
+**Emlyn J. Davies, Glaucia M. Fragoso, Geir Johnsen, Ingrid Ellingsen, (2018), “Combining optics, imaging and artificial intelligence for in-situ characterisation of complex particle populations”, AGU Ocean Sciences, Portland, USA, Feb 2018
+
+**Glaucia Fragoso, Emlyn J. Davies., Ingrid Ellingsen, Asgeir Sørensen, Martin Ludvigsen, Geir Johnsen, (2017), “Assessing phytoplankton and zooplankton dynamics using optical sensors”, UTS C3 AquaFluo II Conference, Sydney, Australia.
+
+**Emlyn J. Davies, Raymond Nepstad, (2017), “In situ characterisation of complex suspended particulates surrounding an active submarine tailings placement site in a Norwegian fjord”, Regional Studies in Marine Science, 16, 198-207, DOI:10.1016/j.rsma.2017.09.008.
+
 **SilCam methods paper:** E.J. Davies, P.J. Brandvik, F. Leirvik, R. Nepstad, The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater, In Marine Pollution Bulletin, Volume 115, Issues 1–2, 2017, Pages 105-114, ISSN 0025-326X, doi:10.1016/j.marpolbul.2016.11.063
 
 **Mine tailings measurements:** Emlyn J. Davies, Raymond Nepstad, In situ characterisation of complex suspended particulates surrounding an active submarine tailings placement site in a Norwegian fjord, In Regional Studies in Marine Science, Volume 16, 2017, Pages 198-207, ISSN 2352-4855
+
+**Emlyn J. Davies, Tor Nordam, Per J. Brandvik, (2017), “A method for in-situ measurement of individual oil droplet interfacial tension”, Gulf of Mexico Ecosystem Conference, New Orleans, Louisiana, USA.
+
+**Emlyn J. Davies, Paal Skjetne, Daniel Krause, Jan E. Olsen, Grim Eidnes, (2017), “Large-scale experimental observations of subsea gas blowouts”, Gulf of Mexico Ecosystem Conference, New Orleans, Louisiana, USA.
+
+**Emlyn J. Davies, Raymond Nepstad, Frode Leirvik, (2016), “Distribution and Transport of Suspended Particles from a Submarine Mine Tailing Discharge: Part 1, Observations”, Particles in Europe, Budapest, Hungary.
+
+**Raymond Nepstad, Emlyn J. Davies, Morten Alver, (2016), “Distribution and Transport of Suspended Particles from a Submarine Mine Tailing Discharge: Part 2, Modelling”, Particles in Europe, Budapest, Hungary.
 
 **Summary of oil spill measurements:** Brandvik PJ, Johansen Ø, Davies EJ, Leirvik F, Krause DF, Daling PS, Dunnebier D, Masutani S, Nagamine I, Storey C, Brady C. Subsea Dispersant Injection-Summary of Operationally Relevant Findings From a Multi-Year Industry Initiative. InSPE International Conference and Exhibition on Health, Safety, Security, Environment, and Social Responsibility 2016 Apr 11. Society of Petroleum Engineers. [https://doi.org/10.2118/179401-MS](https://doi.org/10.2118/179401-MS)
 
