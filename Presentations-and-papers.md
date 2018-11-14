@@ -4,6 +4,8 @@
 
 "Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0)
 
+--
+
 Arden Ahnell, Emlyn J. Davies, Frode Leirvik, Per J. Brandvik, (2018) “Optical Monitoring of Subsea Blowout Droplets and Subsea Dispersant Efficacy”, AMOP Proceedings, Victoria, Canada, October 2018.
 
 Odd G. Brakstad, Emlyn J. Davies, Deni Ribicic, Anika Winkler, Ute Brönner, Roman Netzer, (2018), “Biodegradation of dispersed oil in natural seawaters from Western Greenland and a Norwegian fjord”, Polar Biology, DOI:10.1007/s00300-018-2380-8
