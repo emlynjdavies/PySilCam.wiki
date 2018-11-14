@@ -14,7 +14,7 @@ Glaucia Fragoso, Emlyn J. Davies., Ingrid Ellingsen, Asgeir Sørensen, Martin Lu
 
 Emlyn J. Davies, Raymond Nepstad, (2017), “In situ characterisation of complex suspended particulates surrounding an active submarine tailings placement site in a Norwegian fjord”, Regional Studies in Marine Science, 16, 198-207, DOI:10.1016/j.rsma.2017.09.008.
 
-SilCam methods paper:** E.J. Davies, P.J. Brandvik, F. Leirvik, R. Nepstad, The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater, In Marine Pollution Bulletin, Volume 115, Issues 1–2, 2017, Pages 105-114, ISSN 0025-326X, doi:10.1016/j.marpolbul.2016.11.063
+E.J. Davies, P.J. Brandvik, F. Leirvik, R. Nepstad, The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater, In Marine Pollution Bulletin, Volume 115, Issues 1–2, 2017, Pages 105-114, ISSN 0025-326X, doi:10.1016/j.marpolbul.2016.11.063
 
 Emlyn J. Davies, Raymond Nepstad, In situ characterisation of complex suspended particulates surrounding an active submarine tailings placement site in a Norwegian fjord, In Regional Studies in Marine Science, Volume 16, 2017, Pages 198-207, ISSN 2352-4855
 
