@@ -6,6 +6,9 @@
 
 --
 
+Henry, I.A., R. Netzer, E.J. Davies, J. Skancke, K.M. McFarlin, and O.G. Brakstad, "Marine Snow
+in the Context of Oil Spill Response", Proceedings of the Forty-first AMOP Technical Seminar, Environment and Climate Change Canada, Ottawa, ON, Canada, pp. 521-535, 2018
+
 Davies, E.J., A. Ahnell, F. Leirvik, and P.J. Brandvik, "Optical Monitoring of Subsea Blowout Droplets and Subsea Dispersant Efficacy", Proceedings of the Forty-first AMOP Technical Seminar, Environment and Climate Change Canada, Ottawa, ON, Canada, pp. 90-111, 2018
 
 P. J. Brandvik, C. Storey, E. J. Davies, and F. Leirvik, “Quantification of oil droplets under high pressure laboratory experiments simulating deep water oil releases and subsea dispersants injection (SSDI),” Mar. Pollut. Bull., vol. 138, no. September 2018, pp. 520–525, 2019.
