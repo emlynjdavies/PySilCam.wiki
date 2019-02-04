@@ -23,8 +23,6 @@ Emlyn J. Davies, Raymond Nepstad, (2017), “In situ characterisation of complex
 
 E.J. Davies, P.J. Brandvik, F. Leirvik, R. Nepstad, The use of wide-band transmittance imaging to size and classify suspended particulate matter in seawater, In Marine Pollution Bulletin, Volume 115, Issues 1–2, 2017, Pages 105-114, ISSN 0025-326X, doi:10.1016/j.marpolbul.2016.11.063
 
-Emlyn J. Davies, Raymond Nepstad, In situ characterisation of complex suspended particulates surrounding an active submarine tailings placement site in a Norwegian fjord, In Regional Studies in Marine Science, Volume 16, 2017, Pages 198-207, ISSN 2352-4855
-
 Emlyn J. Davies, Tor Nordam, Per J. Brandvik, (2017), “A method for in-situ measurement of individual oil droplet interfacial tension”, Gulf of Mexico Ecosystem Conference, New Orleans, Louisiana, USA.
 
 Emlyn J. Davies, Paal Skjetne, Daniel Krause, Jan E. Olsen, Grim Eidnes, (2017), “Large-scale experimental observations of subsea gas blowouts”, Gulf of Mexico Ecosystem Conference, New Orleans, Louisiana, USA.
