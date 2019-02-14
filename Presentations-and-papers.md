@@ -6,6 +6,8 @@
 
 --
 
+T. O. Fossum, G. M. Fragoso, E. J. Davies, J. E. Ullgren, and R. Mendes, “Toward adaptive robotic sampling of phytoplankton in the coastal ocean,” Science Robotics, vol. i, pp. 1–12, 2019.
+
 Henry, I.A., R. Netzer, E.J. Davies, J. Skancke, K.M. McFarlin, and O.G. Brakstad, "Marine Snow
 in the Context of Oil Spill Response", Proceedings of the Forty-first AMOP Technical Seminar, Environment and Climate Change Canada, Ottawa, ON, Canada, pp. 521-535, 2018
 
