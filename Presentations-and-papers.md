@@ -6,7 +6,7 @@
 
 --
 
-T. O. Fossum, G. M. Fragoso, E. J. Davies, J. E. Ullgren, and R. Mendes, “Toward adaptive robotic sampling of phytoplankton in the coastal ocean,” Science Robotics, vol. i, pp. 1–12, 2019.
+T. O. Fossum et al., “Toward adaptive robotic sampling of phytoplankton in the coastal ocean,” Sci. Robot., vol. i, pp. 1–12, 2019.
 
 P. Johan, C. Storey, E. John, and Ø. Johansen, “Combined releases of oil and gas under pressure ; the in fl uence of live oil and natural gas on initial oil droplet formation,” Mar. Pollut. Bull., vol. 140, no. January, pp. 485–492, 2019.
 
