@@ -1,8 +1,8 @@
 # Here is a selection of some recent presentations and papers:
 
-"Combining optics, imaging and artificial intelligence for in-situ characterisation of complex particle populations" [AGU Ocean Sciences, Feb 2018](https://www.dropbox.com/s/q1di4m3s2sa2qpg/Davies_et_al_AGU2018_selected_slides.pdf?dl=0)
+"Combining optics, imaging and artificial intelligence for in-situ characterisation of complex particle populations" [AGU Ocean Sciences, Feb 2018](https://www.dropbox.com/s/q1di4m3s2sa2qpg/Davies_et_al_AGU2018_selected_slides.pdf)
 
-"Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx?dl=0)
+"Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx)
 
 --
 
