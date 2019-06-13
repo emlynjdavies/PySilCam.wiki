@@ -6,11 +6,11 @@
 
 --
 
-Fragoso, G. M., Davies, E. J., Ellingsen, I., Chauton, M. S., Fossum, T., Ludvigsen, M., … Johnsen, G. (2019). Physical controls on phytoplankton size structure, photophysiology and suspended particles in a Norwegian biological hotspot. Progress in Oceanography, 175(February), 284–299.
+Fragoso, G. M., Davies, E. J., Ellingsen, I., Chauton, M. S., Fossum, T., Ludvigsen, M., … Johnsen, G. (2019). Physical controls on phytoplankton size structure, photophysiology and suspended particles in a Norwegian biological hotspot. Progress in Oceanography, 175, 284–299.
 
 T. O. Fossum et al., “Toward adaptive robotic sampling of phytoplankton in the coastal ocean,” Science Robotics, vol. i, pp. 1–12, 2019.
 
-Davies, E. J., Dunnebier, D. A. E., Johansen, Ø., Masutani, S., Nagamine, I., & Brandvik, P. J. (2019). Shedding from chemically-treated oil droplets rising in seawater. Marine Pollution Bulletin, 143(November 2018), 256–263.
+Davies, E. J., Dunnebier, D. A. E., Johansen, Ø., Masutani, S., Nagamine, I., & Brandvik, P. J. (2019). Shedding from chemically-treated oil droplets rising in seawater. Marine Pollution Bulletin, 143, 256–263.
 
 P. J. Brandvik, C. Storey, E. J. Davies, and Ø. Johansen, “Combined releases of oil and gas under pressure; the influence of live oil and natural gas on initial oil droplet formation,” Mar. Pollut. Bull., vol. 140, no. January, pp. 485–492, 2019.
 
