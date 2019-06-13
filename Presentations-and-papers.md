@@ -5,6 +5,7 @@
 "Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx)
 
 --
+Fragoso, G. M., Davies, E. J., Ellingsen, I., Chauton, M. S., Fossum, T., Ludvigsen, M., … Johnsen, G. (2019). Physical controls on phytoplankton size structure, photophysiology and suspended particles in a Norwegian biological hotspot. Progress in Oceanography, 175(February), 284–299.
 
 T. O. Fossum et al., “Toward adaptive robotic sampling of phytoplankton in the coastal ocean,” Sci. Robot., vol. i, pp. 1–12, 2019.
 
