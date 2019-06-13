@@ -10,6 +10,8 @@ Fragoso, G. M., Davies, E. J., Ellingsen, I., Chauton, M. S., Fossum, T., Ludvig
 
 T. O. Fossum et al., “Toward adaptive robotic sampling of phytoplankton in the coastal ocean,” Sci. Robot., vol. i, pp. 1–12, 2019.
 
+Davies, E. J., Dunnebier, D. A. E., Johansen, Ø., Masutani, S., Nagamine, I., & Brandvik, P. J. (2019). Shedding from chemically-treated oil droplets rising in seawater. Marine Pollution Bulletin, 143(November 2018), 256–263.
+
 P. J. Brandvik, C. Storey, E. J. Davies, and Ø. Johansen, “Combined releases of oil and gas under pressure; the influence of live oil and natural gas on initial oil droplet formation,” Mar. Pollut. Bull., vol. 140, no. January, pp. 485–492, 2019.
 
 Henry, I.A., R. Netzer, E.J. Davies, J. Skancke, K.M. McFarlin, and O.G. Brakstad, "Marine Snow
