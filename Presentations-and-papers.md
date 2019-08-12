@@ -4,6 +4,10 @@
 [https://gemini.no/2019/03/smart-auv-kartlegger-planteplankton/]
 (https://gemini.no/2019/03/smart-auv-kartlegger-planteplankton/)
 
+"Hvordan oppfører partikler som gruveslam og borestøv seg i havet?"
+[https://gemini.no/kortnytt/hvordan-oppforer-partikler-som-gruveslam-og-borestov-seg-i-havet/]
+(https://gemini.no/kortnytt/hvordan-oppforer-partikler-som-gruveslam-og-borestov-seg-i-havet/)
+
 "Combining optics, imaging and artificial intelligence for in-situ characterisation of complex particle populations" [AGU Ocean Sciences, Feb 2018](https://www.dropbox.com/s/q1di4m3s2sa2qpg/Davies_et_al_AGU2018_selected_slides.pdf)
 
 "Advancing technology for measuring particles": [https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx](https://www.dropbox.com/s/uam39el73cyferf/SINTEFParticleMeasurementsJune2017.pptx)
