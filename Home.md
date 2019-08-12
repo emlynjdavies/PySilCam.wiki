@@ -1,6 +1,6 @@
 # Introduction
 
-We are often challenged by research questions about small particles in the ocean: How big are they, what are they, and how do they move. These are challenging questions to answer because accurate measurement small particles suspended in the water is technically demanding due to their complicated, delicate structures which cover a wide range of sizes, concentrations, and movement characteristics.
+We are often challenged by research questions about small particles in the ocean: How big are they, what are they, and how do they move. These are tricky questions to answer because accurate measurement of small particles suspended in the water is technically demanding due to their complicated, delicate structures which cover a wide range of sizes, concentrations, and movement characteristics.
 
 Since 2014 we have been developing new in-situ particle imaging techniques to help answer questions surrounding the nature of suspended particles in the marine environment.
 Conventional lens-based imaging of suspended particles often suffers from limitations related to depth-of-field, particle occlusion, and perspective errors. These errors can be overcome by the use of holographic imaging or restricted path length telecentric systems such as the SINTEF SilCam.
