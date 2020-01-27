@@ -12,6 +12,8 @@
 
 --
 
+Brakstad, O. G., Altin, D., Davies, E. J., Aas, M., & Nordtug, T. (2020). Interaction between microalgae, marine snow and anionic polyacrylamide APAM at marine conditions. Science of the Total Environment, 705, 135950. https://doi.org/10.1016/j.scitotenv.2019.135950
+
 Fragoso, G. M., Davies, E. J., Ellingsen, I., Chauton, M. S., Fossum, T., Ludvigsen, M., … Johnsen, G. (2019). Physical controls on phytoplankton size structure, photophysiology and suspended particles in a Norwegian biological hotspot. Progress in Oceanography, 175, 284–299.
 
 T. O. Fossum et al., “Toward adaptive robotic sampling of phytoplankton in the coastal ocean,” Science Robotics, vol. i, pp. 1–12, 2019.
