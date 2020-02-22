@@ -5,6 +5,9 @@ We are often challenged by research questions about small particles in the ocean
 Since 2014 we have been developing new in-situ particle imaging techniques to help answer questions surrounding the nature of suspended particles in the marine environment.
 Conventional lens-based imaging of suspended particles often suffers from limitations related to depth-of-field, particle occlusion, and perspective errors. These errors can be overcome by the use of holographic imaging or restricted path length telecentric systems such as the SINTEF SilCam.
 
+An example summary of particle images and statistics that are obtained from PySilCam:
+![](images/ExampleAutoSummaryReport.png)
+
 SINTEF's SilCam has been developed in-house within the department of Environmental Technology, initially to measure large particulate pollutants in seawater. The system has been used both in large-scale experimental subsea releases of oil and gas, and in the field to quantify the distribution of suspended material such as zooplankton, large phytoplankton, mineral grains and marine snow. Images are analysed to provide size distribution and concentrations spanning from ~50𝜇𝑚 to several cm in length, and an approach utilising Deep Convolutional Neural Networks ([Tensorflow](https://www.tensorflow.org)) is used to identify the type of particle, be it a copepod, diatom chain, marine snow etc. True, in-focus particle images are recorded in colour directly, so minimal processing is needed. These images look very much like microscope images (albeit in a lower magnification). A typical image (of 15MB) is processed in about 0.7 seconds to retrieve a particle size distribution, concentration and classified particle types within the image.
 
 ![](images/image002.png)
@@ -52,6 +55,3 @@ The following main processing steps are applied to each image recorded by the si
 The background image used for correction of each raw image is calculated from an average of images recorded immediately prior to the raw image being processed. This allows for real-time moving average background correction. The correction of images reduces noise and gradients in background illumination and small fouling artefacts that may appear of the optics.
 
 The background correction is performed such that corrected pixel values retain sensible physical units, and thus pixel intensities within areas of a corrected image can be (approximately) related to attenuation. The shape of the approximated transmitted spectra (albeit limited to the RGB channels of the camera) can be used as a more quantifiable metric for certain types of material, which can be related to other measurable optical properties and remote sensing.
-
-An example summary of particle images and statistics that are obtained from PySilCam:
-![](images/ExampleAutoSummaryReport.png)
