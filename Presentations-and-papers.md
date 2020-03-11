@@ -12,6 +12,10 @@
 
 --
 
+E Davies, D McKee, SL Basedow, (2020), Is our understanding of particles near the ocean surface distorted by the narrow lens of ocean optics measurements?, Ocean Sciences Meeting, San Diego, 2020
+
+A Saad, E Davies, A Stahl, (2020), Recent Advances in Visual Sensing and Machine Learning Techniques for in-situ Plankton-taxa Classification, Ocean Sciences Meeting, San Diego, 2020
+
 Brakstad, O. G., Altin, D., Davies, E. J., Aas, M., & Nordtug, T. (2020). Interaction between microalgae, marine snow and anionic polyacrylamide APAM at marine conditions. Science of the Total Environment, 705, 135950. https://doi.org/10.1016/j.scitotenv.2019.135950
 
 Malone K., Aman Z.M., Pesch S., Schlüter M., Krause D. (2020) Jet Formation at the Spill Site and Resulting Droplet Size Distributions. In: Murawski S. et al. (eds) Deep Oil Spills. Springer, Cham
