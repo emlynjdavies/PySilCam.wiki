@@ -2,25 +2,7 @@
 
 ## Install and setup python
 
-install conda →  https://www.anaconda.com/download/ Python 3.6 version
-
-Anaconda Prompt may be used for the following
-
-Create a virtual environment (preferably containing a username) using : `conda create -n <name of the environment> python=3.5 scikit-image pandas seaborn`
-
-Unix: `source activate sctest`  (Windows: `activate sctest`)
-
-`conda install --yes -c cogsci pygame psutil sphinx sphinxcontrib pyserial seaborn pyserial setuptools`
-
-`yes | pip install tensorflow==1.1.0 tflearn h5py cmocean psutil openpyxl Sphinx sphinxcontrib-napoleon`
-
-## Install and setup PySilCam
-
-Use a location with some available disc (maybe 10GB) space on computer
-
-`git clone git@github.com:emlynjdavies/PySilCam.git
-
-`cd PySilCam`
+Please see the README file for the latest details on how to install and setup.
 
 ## Setup pysilcam
 
@@ -29,38 +11,6 @@ Unzip the trained tensorflow model from [here](https://github.com/emlynjdavies/P
 The config.ini file (example in the pysilcam folder) assumes you put these files here: 'C:/model/'
 
 Change the model_path config line if you unzip the model to a different location.
-
-`python setup.py develop`
-
-`python setup.py test`
-
---
-
-If silcam fails(might be a windows only problem) with a stacktrace that ends with the following:
-
-> ``from . import _imaging as core``
-
-> ``ImportError: DLL load failed: The specified module could not be found.``
-
-you need to do the following:
-
-`pip uninstall pillow`
-
-`pip install pillow==4.0.0`
-
---
-
-`cd ../`
-
-`mkdir test`
-
-`cd test`
-
-`silcam acquire`
-
-check 'images' are acquiring and ctrl-c to stop. Do not leave this running for long because your disc will fill up!
-
-delete all .silc files
 
 # Making changes
 
