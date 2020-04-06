@@ -2,7 +2,7 @@
 
 ## Install and setup python
 
-Please see the README file for the latest details on how to install and setup.
+Please see the [README](https://github.com/emlynjdavies/PySilCam/blob/public/README.md) file for the latest details on how to install and setup.
 
 ## Setup pysilcam
 
